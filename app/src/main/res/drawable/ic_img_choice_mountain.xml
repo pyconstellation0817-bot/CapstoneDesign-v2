@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="60dp"
+    android:viewportWidth="64"
+    android:viewportHeight="60">
+
+    <!-- 하늘 배경 -->
+    <path android:fillColor="#EEF4FC"
+        android:pathData="M0,0 H64 V60 H0 Z"/>
+
+    <!-- 구름 -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M46,10 A5,5 0 0,1 56,10 A4,4 0 0,1 56,18 L46,18 A4,4 0 0,1 46,10 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M50,8 A4,4 0 1,1 49.99,8 Z"/>
+
+    <!-- 멀리 있는 산 (옅은 색) -->
+    <path android:fillColor="#C0D0E0"
+        android:pathData="M0,42 L20,15 L40,42 Z"/>
+    <path android:fillColor="#D0DFF0"
+        android:pathData="M24,42 L44,18 L64,42 Z"/>
+
+    <!-- 가까운 산 (짙은 색) -->
+    <path android:fillColor="#7A9A70"
+        android:pathData="M0,55 L28,14 L56,55 Z"/>
+
+    <!-- 산 눈/정상 -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M28,14 L22,26 Q25,22 28,20 Q31,22 34,26 Z"/>
+
+    <!-- 등산로 -->
+    <path android:fillColor="#5A7A50"
+        android:pathData="M14,55 Q20,45 24,38 Q26,34 28,32"/>
+
+    <!-- 등산하는 사람 실루엣 -->
+    <!-- 머리 -->
+    <path android:fillColor="#3D3020"
+        android:pathData="M26,30 A2.5,2.5 0 1,1 25.99,30 Z"/>
+    <!-- 몸통 -->
+    <path android:fillColor="#3D3020"
+        android:pathData="M26,32 L24,40 L26,39 L28,40 L26,32 Z"/>
+    <!-- 팔 (지팡이 든 자세) -->
+    <path android:fillColor="#3D3020"
+        android:pathData="M26,34 L22,37 M26,34 L29,37"/>
+    <!-- 지팡이 -->
+    <path android:fillColor="#6A5030"
+        android:pathData="M22,37 L20,43"/>
+
+    <!-- 땅/풀 -->
+    <path android:fillColor="#4A6A40"
+        android:pathData="M0,55 Q16,52 32,54 Q48,56 64,53 L64,60 L0,60 Z"/>
+</vector>

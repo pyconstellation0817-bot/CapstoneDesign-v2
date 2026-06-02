@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- 우주적 밤하늘 -->
+    <path android:fillColor="#07071A"
+        android:pathData="M 0,0 L 200,0 L 200,200 L 0,200 Z"/>
+
+    <!-- 은하수 분위기 (희미한 빛 띠) -->
+    <path android:fillColor="#1A1040" android:fillAlpha="0.7"
+        android:pathData="M 0,30 C 60,20 120,45 180,25 L 200,20 L 200,60 C 140,75 80,52 20,70 Z"/>
+    <path android:fillColor="#0D0830" android:fillAlpha="0.5"
+        android:pathData="M 0,50 C 40,40 100,55 160,42 L 200,38 L 200,65 C 160,72 100,60 40,70 Z"/>
+
+    <!-- 별 그룹 -->
+    <group android:name="stars_group" android:pivotX="100" android:pivotY="50">
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.95"
+            android:pathData="M 18,12 a 2.2,2.2 0 1 0 4.4,0 a 2.2,2.2 0 1 0 -4.4,0 Z"/>
+        <path android:fillColor="#FFE082" android:fillAlpha="0.9"
+            android:pathData="M 52,6 a 1.8,1.8 0 1 0 3.6,0 a 1.8,1.8 0 1 0 -3.6,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"
+            android:pathData="M 82,14 a 2.5,2.5 0 1 0 5,0 a 2.5,2.5 0 1 0 -5,0 Z"/>
+        <path android:fillColor="#B3E5FC" android:fillAlpha="0.9"
+            android:pathData="M 120,8 a 2,2 0 1 0 4,0 a 2,2 0 1 0 -4,0 Z"/>
+        <path android:fillColor="#FFE082" android:fillAlpha="0.95"
+            android:pathData="M 148,4 a 2.8,2.8 0 1 0 5.6,0 a 2.8,2.8 0 1 0 -5.6,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"
+            android:pathData="M 172,16 a 1.5,1.5 0 1 0 3,0 a 1.5,1.5 0 1 0 -3,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"
+            android:pathData="M 195,10 a 2,2 0 1 0 4,0 a 2,2 0 1 0 -4,0 Z"/>
+        <path android:fillColor="#E1BEE7" android:fillAlpha="0.8"
+            android:pathData="M 35,25 a 1.5,1.5 0 1 0 3,0 a 1.5,1.5 0 1 0 -3,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.65"
+            android:pathData="M 165,30 a 1.2,1.2 0 1 0 2.4,0 a 1.2,1.2 0 1 0 -2.4,0 Z"/>
+        <path android:fillColor="#B3E5FC" android:fillAlpha="0.75"
+            android:pathData="M 100,18 a 1.5,1.5 0 1 0 3,0 a 1.5,1.5 0 1 0 -3,0 Z"/>
+        <path android:fillColor="#FFE082" android:fillAlpha="0.7"
+            android:pathData="M 8,38 a 1.2,1.2 0 1 0 2.4,0 a 1.2,1.2 0 1 0 -2.4,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"
+            android:pathData="M 190,35 a 1.8,1.8 0 1 0 3.6,0 a 1.8,1.8 0 1 0 -3.6,0 Z"/>
+    </group>
+
+    <!-- 지면 (신비로운 어두운 대지) -->
+    <path android:fillColor="#0A0500"
+        android:pathData="M 0,172 L 200,172 L 200,200 L 0,200 Z"/>
+    <path android:fillColor="#120A00"
+        android:pathData="M 0,165 C 30,158 70,170 100,165 C 130,160 170,170 200,165 L 200,175 L 0,175 Z"/>
+
+    <!-- 발광하는 뿌리들 -->
+    <group android:name="roots_group">
+        <path android:strokeColor="#5D3A00" android:strokeWidth="3.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 87,165 C 72,168 52,173 28,176"/>
+        <path android:strokeColor="#8B5E00" android:strokeWidth="2.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 85,168 C 68,174 48,180 22,184"/>
+        <path android:strokeColor="#B8860B" android:strokeWidth="1.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 84,171 C 65,178 45,185 18,190"/>
+        <path android:strokeColor="#5D3A00" android:strokeWidth="3.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 113,165 C 128,168 148,173 172,176"/>
+        <path android:strokeColor="#8B5E00" android:strokeWidth="2.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 115,168 C 132,174 152,180 178,184"/>
+        <path android:strokeColor="#B8860B" android:strokeWidth="1.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 116,171 C 135,178 155,185 182,190"/>
+        <!-- 중앙 아래 뿌리 (발광) -->
+        <path android:strokeColor="#DAA520" android:strokeWidth="2"
+            android:fillColor="#00000000"
+            android:pathData="M 96,170 C 92,178 90,185 92,195"/>
+        <path android:strokeColor="#DAA520" android:strokeWidth="2"
+            android:fillColor="#00000000"
+            android:pathData="M 104,170 C 108,178 110,185 108,195"/>
+        <!-- 뿌리 발광 효과 -->
+        <path android:strokeColor="#FFD700" android:strokeWidth="1"
+            android:strokeAlpha="0.5" android:fillColor="#00000000"
+            android:pathData="M 87,165 C 72,168 52,173 28,176"/>
+        <path android:strokeColor="#FFD700" android:strokeWidth="1"
+            android:strokeAlpha="0.5" android:fillColor="#00000000"
+            android:pathData="M 113,165 C 128,168 148,173 172,176"/>
+    </group>
+
+    <!-- 아우라 그룹 (발광 애니메이션) -->
+    <group android:name="aura_group" android:pivotX="100" android:pivotY="88">
+        <path android:fillColor="#FF8F00" android:fillAlpha="0.04"
+            android:pathData="M 5,88 a 95,95 0 1 0 190,0 a 95,95 0 1 0 -190,0 Z"/>
+        <path android:fillColor="#FFB300" android:fillAlpha="0.06"
+            android:pathData="M 22,88 a 78,78 0 1 0 156,0 a 78,78 0 1 0 -156,0 Z"/>
+        <path android:fillColor="#FFD700" android:fillAlpha="0.09"
+            android:pathData="M 42,88 a 58,58 0 1 0 116,0 a 58,58 0 1 0 -116,0 Z"/>
+        <path android:fillColor="#FFF176" android:fillAlpha="0.12"
+            android:pathData="M 62,88 a 38,38 0 1 0 76,0 a 38,38 0 1 0 -76,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.08"
+            android:pathData="M 80,88 a 20,20 0 1 0 40,0 a 20,20 0 1 0 -40,0 Z"/>
+    </group>
+
+    <!-- 나무 기둥 (세계수 - 웅장하고 두꺼운 황금빛 기둥) -->
+    <group android:name="trunk_group" android:pivotX="100" android:pivotY="165">
+        <!-- 기둥 그림자 -->
+        <path android:fillColor="#1A0900"
+            android:pathData="M 80,165 C 76,135 80,80 85,18 L 89,18 C 84,80 81,135 86,165 Z"/>
+        <!-- 기둥 메인 (어두운 호두나무 느낌) -->
+        <path android:fillColor="#3E1F00"
+            android:pathData="M 78,165 C 74,135 78,80 83,18 L 117,18 C 122,80 126,135 122,165 Z"/>
+        <!-- 기둥 중간 밝기 -->
+        <path android:fillColor="#6B3A00"
+            android:pathData="M 83,165 C 80,135 83,80 87,18 L 113,18 C 117,80 120,135 117,165 Z"/>
+        <!-- 기둥 밝은 면 (황금빛) -->
+        <path android:fillColor="#B8760A"
+            android:pathData="M 89,165 C 87,135 89,80 92,18 L 108,18 C 111,80 113,135 111,165 Z"/>
+        <!-- 하이라이트 (발광) -->
+        <path android:fillColor="#DAA520" android:fillAlpha="0.6"
+            android:pathData="M 95,165 C 94,135 95,80 97,18 L 103,18 C 105,80 106,135 105,165 Z"/>
+        <!-- 가장 밝은 선 -->
+        <path android:fillColor="#FFE082" android:fillAlpha="0.3"
+            android:pathData="M 99,165 C 98.5,135 99,80 99.5,18 L 100.5,18 C 101,80 101.5,135 101,165 Z"/>
+    </group>
+
+    <!-- 가지들 -->
+    <group android:name="branches_group" android:pivotX="100" android:pivotY="90">
+        <!-- 왼쪽 대가지 -->
+        <path android:strokeColor="#2D1500" android:strokeWidth="7"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 83,75 C 60,65 35,52 8,38"/>
+        <path android:strokeColor="#5D3200" android:strokeWidth="5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 83,75 C 60,67 37,54 10,40"/>
+        <!-- 오른쪽 대가지 -->
+        <path android:strokeColor="#2D1500" android:strokeWidth="7"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 117,75 C 140,65 165,52 192,38"/>
+        <path android:strokeColor="#5D3200" android:strokeWidth="5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 117,75 C 140,67 163,54 190,40"/>
+        <!-- 왼쪽 위 가지 -->
+        <path android:strokeColor="#3E2200" android:strokeWidth="4.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 86,48 C 65,38 42,28 15,18"/>
+        <path android:strokeColor="#6B3800" android:strokeWidth="3"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 86,48 C 67,40 44,30 18,20"/>
+        <!-- 오른쪽 위 가지 -->
+        <path android:strokeColor="#3E2200" android:strokeWidth="4.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 114,48 C 135,38 158,28 185,18"/>
+        <path android:strokeColor="#6B3800" android:strokeWidth="3"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 114,48 C 133,40 156,30 182,20"/>
+        <!-- 왼쪽 중가지 -->
+        <path android:strokeColor="#4E2800" android:strokeWidth="4"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 82,105 C 62,100 42,96 18,95"/>
+        <!-- 오른쪽 중가지 -->
+        <path android:strokeColor="#4E2800" android:strokeWidth="4"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 118,105 C 138,100 158,96 182,95"/>
+        <!-- 왼쪽 아래 가지 -->
+        <path android:strokeColor="#5D3200" android:strokeWidth="3.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 81,130 C 62,127 44,125 22,125"/>
+        <!-- 오른쪽 아래 가지 -->
+        <path android:strokeColor="#5D3200" android:strokeWidth="3.5"
+            android:strokeLineCap="round" android:fillColor="#00000000"
+            android:pathData="M 119,130 C 138,127 156,125 178,125"/>
+    </group>
+
+    <!-- 잎 그룹 (신비로운 청록색 잎) -->
+    <group android:name="leaves_group" android:pivotX="100" android:pivotY="80">
+        <!-- 중앙 상단 대형 잎 -->
+        <path android:fillColor="#00251A"
+            android:pathData="M 56,8 a 46,46 0 1 0 88,0 a 46,46 0 1 0 -88,0 Z"/>
+        <path android:fillColor="#00363D"
+            android:pathData="M 60,5 a 40,40 0 1 0 80,0 a 40,40 0 1 0 -80,0 Z"/>
+        <path android:fillColor="#004D40"
+            android:pathData="M 65,2 a 35,35 0 1 0 70,0 a 35,35 0 1 0 -70,0 Z"/>
+        <path android:fillColor="#00695C"
+            android:pathData="M 70,0 a 30,30 0 1 0 60,0 a 30,30 0 1 0 -60,0 Z"/>
+        <!-- 왼쪽 대가지 잎 -->
+        <path android:fillColor="#00251A"
+            android:pathData="M -10,28 a 28,28 0 1 0 56,0 a 28,28 0 1 0 -56,0 Z"/>
+        <path android:fillColor="#004D40"
+            android:pathData="M -7,26 a 25,25 0 1 0 50,0 a 25,25 0 1 0 -50,0 Z"/>
+        <path android:fillColor="#00695C"
+            android:pathData="M -4,24 a 22,22 0 1 0 44,0 a 22,22 0 1 0 -44,0 Z"/>
+        <!-- 오른쪽 대가지 잎 -->
+        <path android:fillColor="#00251A"
+            android:pathData="M 154,28 a 28,28 0 1 0 56,0 a 28,28 0 1 0 -56,0 Z"/>
+        <path android:fillColor="#004D40"
+            android:pathData="M 157,26 a 25,25 0 1 0 50,0 a 25,25 0 1 0 -50,0 Z"/>
+        <path android:fillColor="#00695C"
+            android:pathData="M 160,24 a 22,22 0 1 0 44,0 a 22,22 0 1 0 -44,0 Z"/>
+        <!-- 왼쪽 위 가지 잎 -->
+        <path android:fillColor="#00363D"
+            android:pathData="M 0,10 a 20,20 0 1 0 40,0 a 20,20 0 1 0 -40,0 Z"/>
+        <path android:fillColor="#004D40"
+            android:pathData="M 3,9 a 17,17 0 1 0 34,0 a 17,17 0 1 0 -34,0 Z"/>
+        <!-- 오른쪽 위 가지 잎 -->
+        <path android:fillColor="#00363D"
+            android:pathData="M 160,10 a 20,20 0 1 0 40,0 a 20,20 0 1 0 -40,0 Z"/>
+        <path android:fillColor="#004D40"
+            android:pathData="M 163,9 a 17,17 0 1 0 34,0 a 17,17 0 1 0 -34,0 Z"/>
+        <!-- 왼쪽 중가지 잎 -->
+        <path android:fillColor="#004D40" android:fillAlpha="0.9"
+            android:pathData="M 0,85 a 22,22 0 1 0 44,0 a 22,22 0 1 0 -44,0 Z"/>
+        <path android:fillColor="#00695C"
+            android:pathData="M 3,83 a 19,19 0 1 0 38,0 a 19,19 0 1 0 -38,0 Z"/>
+        <!-- 오른쪽 중가지 잎 -->
+        <path android:fillColor="#004D40" android:fillAlpha="0.9"
+            android:pathData="M 156,85 a 22,22 0 1 0 44,0 a 22,22 0 1 0 -44,0 Z"/>
+        <path android:fillColor="#00695C"
+            android:pathData="M 159,83 a 19,19 0 1 0 38,0 a 19,19 0 1 0 -38,0 Z"/>
+        <!-- 왼쪽 아래 가지 잎 -->
+        <path android:fillColor="#00695C" android:fillAlpha="0.85"
+            android:pathData="M 4,115 a 20,20 0 1 0 40,0 a 20,20 0 1 0 -40,0 Z"/>
+        <!-- 오른쪽 아래 가지 잎 -->
+        <path android:fillColor="#00695C" android:fillAlpha="0.85"
+            android:pathData="M 156,115 a 20,20 0 1 0 40,0 a 20,20 0 1 0 -40,0 Z"/>
+
+        <!-- 신비로운 청록 하이라이트 -->
+        <path android:fillColor="#26C6DA" android:fillAlpha="0.22"
+            android:pathData="M 75,0 a 25,22 0 1 0 50,0 a 25,22 0 1 0 -50,0 Z"/>
+        <path android:fillColor="#00BCD4" android:fillAlpha="0.18"
+            android:pathData="M 5,22 a 17,15 0 1 0 34,0 a 17,15 0 1 0 -34,0 Z"/>
+        <path android:fillColor="#00BCD4" android:fillAlpha="0.18"
+            android:pathData="M 161,22 a 17,15 0 1 0 34,0 a 17,15 0 1 0 -34,0 Z"/>
+        <!-- 황금빛 잎 끝 장식 -->
+        <path android:fillColor="#FFD700" android:fillAlpha="0.12"
+            android:pathData="M 80,0 a 20,18 0 1 0 40,0 a 20,18 0 1 0 -40,0 Z"/>
+    </group>
+
+    <!-- 기둥 발광 오버레이 -->
+    <group android:name="glow_trunk" android:pivotX="100" android:pivotY="90">
+        <path android:fillColor="#FFD700" android:fillAlpha="0.18"
+            android:pathData="M 91,165 C 90,135 91,80 93,18 L 107,18 C 109,80 110,135 109,165 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.06"
+            android:pathData="M 97,165 C 96.5,135 97,80 98,18 L 102,18 C 103,80 103.5,135 103,165 Z"/>
+    </group>
+
+    <!-- 발광 입자 그룹 -->
+    <group android:name="particles_group" android:pivotX="100" android:pivotY="80">
+        <path android:fillColor="#FFE082" android:fillAlpha="0.95"
+            android:pathData="M 57,68 a 3.5,3.5 0 1 0 7,0 a 3.5,3.5 0 1 0 -7,0 Z"/>
+        <path android:fillColor="#B2EBF2" android:fillAlpha="0.9"
+            android:pathData="M 136,60 a 3,3 0 1 0 6,0 a 3,3 0 1 0 -6,0 Z"/>
+        <path android:fillColor="#FFE082" android:fillAlpha="0.8"
+            android:pathData="M 38,100 a 2.5,2.5 0 1 0 5,0 a 2.5,2.5 0 1 0 -5,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.95"
+            android:pathData="M 160,90 a 3,3 0 1 0 6,0 a 3,3 0 1 0 -6,0 Z"/>
+        <path android:fillColor="#E1F5FE" android:fillAlpha="0.85"
+            android:pathData="M 72,42 a 2.5,2.5 0 1 0 5,0 a 2.5,2.5 0 1 0 -5,0 Z"/>
+        <path android:fillColor="#FFD700" android:fillAlpha="0.9"
+            android:pathData="M 125,48 a 3.5,3.5 0 1 0 7,0 a 3.5,3.5 0 1 0 -7,0 Z"/>
+        <path android:fillColor="#FFFFFF" android:fillAlpha="0.75"
+            android:pathData="M 22,80 a 2,2 0 1 0 4,0 a 2,2 0 1 0 -4,0 Z"/>
+        <path android:fillColor="#FFE082" android:fillAlpha="0.85"
+            android:pathData="M 175,72 a 2.5,2.5 0 1 0 5,0 a 2.5,2.5 0 1 0 -5,0 Z"/>
+        <path android:fillColor="#B2EBF2" android:fillAlpha="0.8"
+            android:pathData="M 100,22 a 2,2 0 1 0 4,0 a 2,2 0 1 0 -4,0 Z"/>
+    </group>
+
+</vector>

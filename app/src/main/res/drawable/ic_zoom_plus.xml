@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- 돋보기 원 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#4A7C59"
+        android:strokeWidth="2.5"
+        android:pathData="M13,13 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+
+    <!-- 돋보기 손잡이 -->
+    <path
+        android:strokeColor="#4A7C59"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M18.5,18.5 L26,26" />
+
+    <!-- + 가로선 -->
+    <path
+        android:strokeColor="#4A7C59"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M8.5,13 L17.5,13" />
+
+    <!-- + 세로선 -->
+    <path
+        android:strokeColor="#4A7C59"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M13,8.5 L13,17.5" />
+
+</vector>

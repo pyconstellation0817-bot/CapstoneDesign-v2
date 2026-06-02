@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="60dp"
+    android:viewportWidth="64"
+    android:viewportHeight="60">
+
+    <!-- 배경 (뿌연 하늘) -->
+    <path android:fillColor="#E8EEF0"
+        android:pathData="M0,0 H64 V60 H0 Z"/>
+
+    <!-- 흐릿한 나무 실루엣 왼쪽 -->
+    <path android:fillColor="#B8C8CC"
+        android:pathData="M8,50 L8,32 C8,28 10,26 13,26 C16,26 18,28 18,32 L18,50 Z"/>
+    <path android:fillColor="#C0D0D4"
+        android:pathData="M13,20 A8,10 0 1,1 12.99,20 Z"/>
+
+    <!-- 흐릿한 나무 실루엣 오른쪽 -->
+    <path android:fillColor="#B0C0C8"
+        android:pathData="M46,50 L46,34 C46,30 48,28 51,28 C54,28 56,30 56,34 L56,50 Z"/>
+    <path android:fillColor="#B8C8CC"
+        android:pathData="M51,22 A7,9 0 1,1 50.99,22 Z"/>
+
+    <!-- 안개 레이어 1 (가장 아래) -->
+    <path android:fillColor="#D4E0E4"
+        android:alpha="0.85"
+        android:pathData="M0,44 Q16,40 32,43 Q48,46 64,41 L64,50 Q48,54 32,51 Q16,48 0,52 Z"/>
+
+    <!-- 안개 레이어 2 -->
+    <path android:fillColor="#DCE8EC"
+        android:alpha="0.90"
+        android:pathData="M0,36 Q20,32 40,35 Q54,37 64,33 L64,42 Q54,46 40,43 Q20,40 0,44 Z"/>
+
+    <!-- 안개 레이어 3 (가장 짙음) -->
+    <path android:fillColor="#E4EEF2"
+        android:alpha="0.95"
+        android:pathData="M0,27 Q12,23 28,26 Q44,29 64,24 L64,34 Q44,39 28,36 Q12,33 0,37 Z"/>
+
+    <!-- 길 잃은 사람 실루엣 (희미하게) -->
+    <path android:fillColor="#A8B8C0"
+        android:pathData="M30,38 A3,3 0 1,1 29.99,38 Z"/>
+    <path android:fillColor="#A8B8C0"
+        android:pathData="M30,41 L28,50 L30,49 L32,50 L30,41 Z"/>
+    <path android:fillColor="#A8B8C0"
+        android:pathData="M27,43 L33,44"/>
+
+    <!-- 맨 위 짙은 안개 -->
+    <path android:fillColor="#EAF2F4"
+        android:pathData="M0,18 Q22,14 44,18 Q56,20 64,16 L64,26 Q56,30 44,27 Q22,23 0,27 Z"/>
+</vector>

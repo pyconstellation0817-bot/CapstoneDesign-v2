@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="22"
+    android:viewportHeight="22">
+    <!-- 액자 외곽 -->
+    <path android:fillColor="@android:color/transparent"
+        android:pathData="M2,4 Q2,2 4,2 H18 Q20,2 20,4 V18 Q20,20 18,20 H4 Q2,20 2,18 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"/>
+    <!-- 산 실루엣 -->
+    <path android:fillColor="@android:color/transparent"
+        android:pathData="M3,16 L8,9 L13,14 L16,10 L21,16"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <!-- 해 (원) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M15,6 A2.5,2.5 0 1,1 14.99,6 Z"/>
+</vector>

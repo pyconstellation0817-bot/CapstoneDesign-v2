@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="28dp"
+    android:background="@drawable/bg_praise_card_dialog">
+
+    <!-- 이모지 크게 -->
+    <TextView
+        android:id="@+id/tv_praise_emoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌱"
+        android:textSize="56sp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- 칭찬 제목 -->
+    <TextView
+        android:id="@+id/tv_praise_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="첫 레벨업!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1B5E20"
+        android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- 획득 칭호 배지 -->
+    <TextView
+        android:id="@+id/tv_praise_new_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="학습 새싹 🌱 칭호 획득!"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:background="@drawable/bg_badge_green_light"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- 메시지 -->
+    <TextView
+        android:id="@+id/tv_praise_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="씨앗이 새싹으로 자라났어요.\n꾸준히 하면 나무가 될 거예요!"
+        android:textSize="16sp"
+        android:textColor="#4A7C59"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 확인 버튼 -->
+    <Button
+        android:id="@+id/btn_praise_ok"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="확인했어요!"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#43A047"
+        app:cornerRadius="14dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto"/>
+
+</LinearLayout>

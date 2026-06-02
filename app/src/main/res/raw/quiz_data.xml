@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quiz_bank>
+
+    <!-- ===================== 속담 10문제(p00~) ===================== -->
+    <category type="속담">
+
+        <question id="p001" format="빈칸">
+            <text>가는 말이 고와야 오는 말이 ___.</text>
+            <answer>곱다</answer>
+            <choices>
+                <choice>밉다</choice>
+                <choice>곱다</choice>
+                <choice>쓰다</choice>
+                <choice>차다</choice>
+            </choices>
+            <hint>상대에게 잘 대해야 나도 잘 대접받아요</hint>
+        </question>
+
+        <question id="p002" format="뜻맞추기">
+            <text>"콩 심은 데 콩 나고 팥 심은 데 팥 난다"의 뜻은?</text>
+            <answer>모든 일은 원인에 따라 결과가 생긴다</answer>
+            <choices>
+                <choice>열심히 일하면 반드시 보상이 온다</choice>
+                <choice>모든 일은 원인에 따라 결과가 생긴다</choice>
+                <choice>작은 것을 소중히 여겨야 한다</choice>
+                <choice>욕심을 부리면 화를 입는다</choice>
+            </choices>
+            <hint>심은 씨앗 그대로 자라나요</hint>
+        </question>
+
+        <question id="p003" format="빈칸">
+            <text>발 없는 말이 ___ 리를 간다.</text>
+            <answer>천</answer>
+            <choices>
+                <choice>백</choice>
+                <choice>만</choice>
+                <choice>천</choice>
+                <choice>오백</choice>
+            </choices>
+            <hint>말(언어)은 빠르게 퍼져나가요</hint>
+        </question>
+
+        <question id="p004" format="뜻맞추기">
+            <text>"호랑이도 제 말 하면 온다"의 뜻은?</text>
+            <answer>남의 이야기를 하고 있으면 그 사람이 나타난다</answer>
+            <choices>
+                <choice>무서운 것도 마음을 먹으면 이길 수 있다</choice>
+                <choice>남의 이야기를 하고 있으면 그 사람이 나타난다</choice>
+                <choice>어디서나 조심해야 한다</choice>
+                <choice>용감한 사람은 두려움이 없다</choice>
+            </choices>
+            <hint>누군가 이야기할 때 그 사람이 딱!</hint>
+        </question>
+
+        <question id="p005" format="빈칸">
+            <text>배보다 ___ 가 더 크다.</text>
+            <answer>배꼽</answer>
+            <choices>
+                <choice>허리</choice>
+                <choice>배꼽</choice>
+                <choice>등</choice>
+                <choice>어깨</choice>
+            </choices>
+            <hint>부수적인 것이 주된 것보다 클 때</hint>
+        </question>
+
+        <question id="p006" format="뜻맞추기">
+            <text>"공든 탑이 무너지랴"의 뜻은?</text>
+            <answer>정성껏 한 일은 쉽게 무너지지 않는다</answer>
+            <choices>
+                <choice>높은 탑은 바람에 무너질 수 있다</choice>
+                <choice>정성껏 한 일은 쉽게 무너지지 않는다</choice>
+                <choice>어떤 일이든 시작이 중요하다</choice>
+                <choice>힘든 일은 함께 해야 한다</choice>
+            </choices>
+            <hint>공들여 쌓은 것은 쉽게 허물어지지 않아요</hint>
+        </question>
+
+        <question id="p007" format="빈칸">
+            <text>낮말은 새가 듣고 밤말은 ___ 가 듣는다.</text>
+            <answer>쥐</answer>
+            <choices>
+                <choice>고양이</choice>
+                <choice>개</choice>
+                <choice>쥐</choice>
+                <choice>뱀</choice>
+            </choices>
+            <hint>언제 어디서나 말조심해야 해요</hint>
+        </question>
+
+        <question id="p008" format="뜻맞추기">
+            <text>"세 살 버릇 여든까지 간다"의 뜻은?</text>
+            <answer>어릴 때 생긴 버릇은 늙어서도 고치기 어렵다</answer>
+            <choices>
+                <choice>어린 시절이 인생에서 가장 중요하다</choice>
+                <choice>어릴 때 생긴 버릇은 늙어서도 고치기 어렵다</choice>
+                <choice>나이가 들어도 배울 수 있다</choice>
+                <choice>젊었을 때 열심히 일해야 한다</choice>
+            </choices>
+            <hint>어릴 때 습관이 평생 간다는 뜻이에요</hint>
+        </question>
+
+        <question id="p009" format="빈칸">
+            <text>급할수록 ___ 가라.</text>
+            <answer>돌아</answer>
+            <choices>
+                <choice>빨리</choice>
+                <choice>천천히</choice>
+                <choice>돌아</choice>
+                <choice>멈추고</choice>
+            </choices>
+            <hint>서두를수록 오히려 신중해야 해요</hint>
+        </question>
+
+        <question id="p010" format="뜻맞추기">
+            <text>"우물 안 개구리"의 뜻은?</text>
+            <answer>넓은 세상을 모르고 자기 좁은 생각에만 갇혀 있는 사람</answer>
+            <choices>
+                <choice>물을 좋아하는 사람</choice>
+                <choice>넓은 세상을 모르고 자기 좁은 생각에만 갇혀 있는 사람</choice>
+                <choice>항상 시원한 곳을 찾는 사람</choice>
+                <choice>작은 것에 만족하며 사는 사람</choice>
+            </choices>
+            <hint>좁은 세계에서 벗어나지 못한 사람이에요</hint>
+        </question>
+
+    </category>
+
+    <!-- ===================== 사자성어 10문제 ===================== -->
+    <category type="사자성어">
+
+        <question id="c001" format="뜻맞추기">
+            <text>"일석이조(一石二鳥)"의 뜻은?</text>
+            <answer>돌 하나로 새 두 마리를 잡는다, 한 가지로 두 가지 이익을 얻음</answer>
+            <choices>
+                <choice>한 가지 일에 온 힘을 쏟는다</choice>
+                <choice>돌 하나로 새 두 마리를 잡는다, 한 가지로 두 가지 이익을 얻음</choice>
+                <choice>서로 도우며 함께 성장한다</choice>
+                <choice>처음 시작이 어렵고 힘들다</choice>
+            </choices>
+            <hint>하나로 두 가지를 얻어요!</hint>
+        </question>
+
+        <question id="c002" format="빈칸">
+            <text>사면초가(四面楚歌)에서 '사면'은 ___ 을 뜻합니다.</text>
+            <answer>사방</answer>
+            <choices>
+                <choice>하늘</choice>
+                <choice>사방</choice>
+                <choice>앞뒤</choice>
+                <choice>좌우</choice>
+            </choices>
+            <hint>동서남북 네 방향이에요</hint>
+        </question>
+
+        <question id="c003" format="뜻맞추기">
+            <text>"청출어람(靑出於藍)"의 뜻은?</text>
+            <answer>제자가 스승보다 더 뛰어남</answer>
+            <choices>
+                <choice>파란 하늘처럼 맑은 마음을 가져야 한다</choice>
+                <choice>제자가 스승보다 더 뛰어남</choice>
+                <choice>자연을 소중히 여겨야 한다</choice>
+                <choice>배움에는 끝이 없다</choice>
+            </choices>
+            <hint>쪽에서 뽑은 파란색이 쪽보다 더 푸르다는 뜻이에요</hint>
+        </question>
+
+        <question id="c004" format="그림고르기">
+            <text>"우공이산(愚公移山)"을 가장 잘 나타낸 것은?</text>
+            <answer>노인이 꾸준히 산을 파는 그림</answer>
+            <choices>
+                <choice>강물이 바다로 흘러가는 모습</choice>
+                <choice>나무가 빠르게 자라는 모습</choice>
+                <choice>노인이 꾸준히 산을 파는 그림</choice>
+                <choice>새가 높이 날아오르는 모습</choice>
+            </choices>
+            <hint>어리석어 보여도 꾸준히 하면 이뤄낼 수 있어요</hint>
+        </question>
+
+        <question id="c005" format="뜻맞추기">
+            <text>"온고지신(溫故知新)"의 뜻은?</text>
+            <answer>옛것을 익히고 새것을 앎</answer>
+            <choices>
+                <choice>따뜻한 마음으로 새 친구를 사귄다</choice>
+                <choice>옛것을 익히고 새것을 앎</choice>
+                <choice>오래된 것은 버리고 새것을 취한다</choice>
+                <choice>지식은 항상 새로워야 한다</choice>
+            </choices>
+            <hint>과거를 돌아보고 새로운 것을 배운다는 뜻이에요</hint>
+        </question>
+
+        <question id="c006" format="빈칸">
+            <text>유비무환(有備無患)의 뜻: 준비가 있으면 ___ 이 없다.</text>
+            <answer>근심</answer>
+            <choices>
+                <choice>실수</choice>
+                <choice>근심</choice>
+                <choice>후회</choice>
+                <choice>두려움</choice>
+            </choices>
+            <hint>미리 준비하면 걱정할 게 없어요</hint>
+        </question>
+
+        <question id="c007" format="뜻맞추기">
+            <text>"마이동풍(馬耳東風)"의 뜻은?</text>
+            <answer>남의 말을 귀담아듣지 않고 흘려버림</answer>
+            <choices>
+                <choice>동쪽에서 불어오는 따뜻한 봄바람</choice>
+                <choice>남의 말을 귀담아듣지 않고 흘려버림</choice>
+                <choice>말처럼 빠르게 달려간다</choice>
+                <choice>바람처럼 자유롭게 산다</choice>
+            </choices>
+            <hint>말(馬)의 귀에 봄바람, 아무 느낌이 없지요</hint>
+        </question>
+
+        <question id="c008" format="그림고르기">
+            <text>"오리무중(五里霧中)"을 가장 잘 나타낸 것은?</text>
+            <answer>짙은 안개 속에서 길을 잃은 모습</answer>
+            <choices>
+                <choice>환하게 빛나는 길</choice>
+                <choice>짙은 안개 속에서 길을 잃은 모습</choice>
+                <choice>강을 건너는 사람들</choice>
+                <choice>높은 산을 오르는 모습</choice>
+            </choices>
+            <hint>짙은 안개 속처럼 갈피를 못 잡는 상태예요</hint>
+        </question>
+
+        <question id="c009" format="뜻맞추기">
+            <text>"결초보은(結草報恩)"의 뜻은?</text>
+            <answer>죽은 후에도 은혜를 잊지 않고 갚는다</answer>
+            <choices>
+                <choice>풀을 모아 집을 짓는다</choice>
+                <choice>죽은 후에도 은혜를 잊지 않고 갚는다</choice>
+                <choice>자연에 감사하며 산다</choice>
+                <choice>어려운 일도 함께하면 쉬워진다</choice>
+            </choices>
+            <hint>풀을 엮어서라도 은혜를 갚는다는 뜻이에요</hint>
+        </question>
+
+        <question id="c010" format="빈칸">
+            <text>동병상련(同病相憐): 같은 ___ 을 앓는 사람끼리 서로 가엾게 여긴다.</text>
+            <answer>병</answer>
+            <choices>
+                <choice>고향</choice>
+                <choice>나이</choice>
+                <choice>병</choice>
+                <choice>꿈</choice>
+            </choices>
+            <hint>어려운 처지의 사람들끼리 서로 동정해요</hint>
+        </question>
+
+    </category>
+
+    <!-- ===================== 옛 고유어(k00~) 10문제 ===================== -->
+    <category type="고유어">
+
+        <question id="k001" format="뜻맞추기">
+            <text>"고뿔"은 무슨 뜻일까요?</text>
+            <answer>코감기</answer>
+            <choices>
+                <choice>머리가 아픈 병</choice>
+                <choice>코감기</choice>
+                <choice>배탈</choice>
+                <choice>기침병</choice>
+            </choices>
+            <hint>겨울에 코가 막히고 훌쩍거리는 병이에요</hint>
+        </question>
+
+        <question id="k002" format="뜻맞추기">
+            <text>"나락"은 무슨 뜻일까요?</text>
+            <answer>벼 (쌀이 되기 전의 곡식)</answer>
+            <choices>
+                <choice>낭떠러지</choice>
+                <choice>벼 (쌀이 되기 전의 곡식)</choice>
+                <choice>낙엽</choice>
+                <choice>나뭇가지</choice>
+            </choices>
+            <hint>가을에 황금빛으로 익는 곡식이에요</hint>
+        </question>
+
+        <question id="k003" format="빈칸">
+            <text>"아름답다"의 옛말은 ___ 답다 입니다.</text>
+            <answer>고</answer>
+            <choices>
+                <choice>밝</choice>
+                <choice>고</choice>
+                <choice>참</choice>
+                <choice>빛</choice>
+            </choices>
+            <hint>예쁘고 곱다는 뜻의 옛 표현이에요</hint>
+        </question>
+
+        <question id="k004" format="뜻맞추기">
+            <text>"시나브로"는 무슨 뜻일까요?</text>
+            <answer>모르는 사이에 조금씩</answer>
+            <choices>
+                <choice>갑자기 빠르게</choice>
+                <choice>모르는 사이에 조금씩</choice>
+                <choice>매우 크게</choice>
+                <choice>이리저리 흔들리며</choice>
+            </choices>
+            <hint>눈치채지 못하는 사이 천천히 변해가는 것이에요</hint>
+        </question>
+
+        <question id="k005" format="뜻맞추기">
+            <text>"도란도란"은 어떤 모습을 표현한 말일까요?</text>
+            <answer>여럿이 나지막하게 정답게 이야기하는 모양</answer>
+            <choices>
+                <choice>혼자 중얼거리는 모양</choice>
+                <choice>여럿이 나지막하게 정답게 이야기하는 모양</choice>
+                <choice>시끄럽게 다투는 모양</choice>
+                <choice>졸린 듯 웅얼거리는 모양</choice>
+            </choices>
+            <hint>가족이 오순도순 이야기 나누는 느낌이에요</hint>
+        </question>
+
+        <question id="k006" format="빈칸">
+            <text>오래전 할머니들이 쓰던 말로, 남편을 부르는 말은 "___방"이에요.</text>
+            <answer>바깥</answer>
+            <choices>
+                <choice>안</choice>
+                <choice>바깥</choice>
+                <choice>앞</choice>
+                <choice>큰</choice>
+            </choices>
+            <hint>집 밖에서 일하는 남편을 가리켜요</hint>
+        </question>
+
+        <question id="k007" format="뜻맞추기">
+            <text>"가람"은 무슨 뜻일까요?</text>
+            <answer>강(江)</answer>
+            <choices>
+                <choice>바람</choice>
+                <choice>강(江)</choice>
+                <choice>하늘</choice>
+                <choice>마을</choice>
+            </choices>
+            <hint>물이 흘러가는 넓은 곳이에요</hint>
+        </question>
+
+        <question id="k008" format="뜻맞추기">
+            <text>"미쁘다"는 무슨 뜻일까요?</text>
+            <answer>믿음직스럽다</answer>
+            <choices>
+                <choice>예쁘다</choice>
+                <choice>믿음직스럽다</choice>
+                <choice>밉다</choice>
+                <choice>귀엽다</choice>
+            </choices>
+            <hint>믿을 수 있고 든든한 느낌이에요</hint>
+        </question>
+
+        <question id="k009" format="빈칸">
+            <text>"하늘"의 옛 고유어는 "___"입니다.</text>
+            <answer>하ᄂᆞᆯ</answer>
+            <choices>
+                <choice>별빛</choice>
+                <choice>구름</choice>
+                <choice>하ᄂᆞᆯ</choice>
+                <choice>누리</choice>
+            </choices>
+            <hint>위에 펼쳐진 파란 공간이에요</hint>
+        </question>
+
+        <question id="k010" format="뜻맞추기">
+            <text>"어름"은 무엇을 가리키는 옛말일까요?</text>
+            <answer>얼음</answer>
+            <choices>
+                <choice>가을</choice>
+                <choice>얼음</choice>
+                <choice>어둠</choice>
+                <choice>서리</choice>
+            </choices>
+            <hint>겨울에 물이 꽁꽁 얼면 생기는 것이에요</hint>
+        </question>
+
+    </category>
+
+</quiz_bank>

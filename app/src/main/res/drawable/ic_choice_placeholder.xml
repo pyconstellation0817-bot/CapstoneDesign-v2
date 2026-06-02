@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 그림고르기 문제에서 이미지가 없을 때 표시하는 기본 아이콘 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- 외곽 사각형 -->
+    <path
+        android:fillColor="#E0DBD0"
+        android:pathData="M6,8 Q6,6 8,6 L40,6 Q42,6 42,8 L42,40 Q42,42 40,42 L8,42 Q6,42 6,40 Z" />
+
+    <!-- 산 모양 (그림 상징) -->
+    <path
+        android:fillColor="#B0A898"
+        android:pathData="M8,36 L18,20 L26,30 L32,22 L40,36 Z" />
+
+    <!-- 해 (원) -->
+    <path
+        android:fillColor="#C8BE9A"
+        android:pathData="M32,14 A5,5 0 1,1 31.99,14 Z" />
+
+</vector>

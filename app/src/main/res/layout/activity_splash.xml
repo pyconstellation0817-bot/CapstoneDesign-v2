@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF8F4">
+
+    <!-- 중앙 메인 콘텐츠 -->
+    <LinearLayout
+        android:id="@+id/layoutSplashCenter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- 나무 아이콘 -->
+        <ImageView
+            android:id="@+id/ivSplashTree"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:src="@drawable/ic_tree_stage4"
+            android:scaleType="centerInside"
+            android:contentDescription="나무" />
+
+        <!-- 앱 이름 -->
+        <TextView
+            android:id="@+id/tvSplashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="기억회복 프로그램"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2A2520"
+            android:fontFamily="serif"
+            android:letterSpacing="-0.02"
+            android:layout_marginTop="20dp" />
+
+        <!-- 서브타이틀 -->
+        <TextView
+            android:id="@+id/tvSplashSub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="오늘도 기억을 함께 키워요"
+            android:textSize="16sp"
+            android:textColor="#9A9088"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <!-- 하단 로딩 점 3개 -->
+    <LinearLayout
+        android:id="@+id/layoutDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="72dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginEnd="7dp" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginEnd="7dp" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="9dp"
+            android:layout_height="9dp" />
+
+    </LinearLayout>
+
+</FrameLayout>

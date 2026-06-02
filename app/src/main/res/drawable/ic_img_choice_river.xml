@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="60dp"
+    android:viewportWidth="64"
+    android:viewportHeight="60">
+
+    <!-- 하늘 -->
+    <path android:fillColor="#E8F4FC"
+        android:pathData="M0,0 H64 V30 H0 Z"/>
+
+    <!-- 땅 (강 양쪽) -->
+    <path android:fillColor="#9DC870"
+        android:pathData="M0,28 Q10,24 16,28 Q20,30 16,36 Q10,42 0,40 Z"/>
+    <path android:fillColor="#9DC870"
+        android:pathData="M64,28 Q54,24 48,28 Q44,30 48,36 Q54,42 64,40 Z"/>
+
+    <!-- 강 본체 -->
+    <path android:fillColor="#5AAAD8"
+        android:pathData="M16,28 Q32,22 48,28 Q52,38 48,48 Q32,54 16,48 Q12,38 16,28 Z"/>
+
+    <!-- 강물 흐름 물결 1 -->
+    <path android:fillColor="#80C0E8"
+        android:pathData="M20,32 Q26,30 32,32 Q38,34 44,32"/>
+    <!-- 강물 흐름 물결 2 -->
+    <path android:fillColor="#80C0E8"
+        android:pathData="M18,38 Q26,36 34,38 Q40,40 46,38"/>
+    <!-- 강물 흐름 물결 3 -->
+    <path android:fillColor="#80C0E8"
+        android:pathData="M20,44 Q28,42 36,44 Q42,46 48,44"/>
+
+    <!-- 하늘 구름 -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,8 A4,4 0 0,1 20,8 A3,3 0 0,1 20,14 L10,14 A3,3 0 0,1 10,8 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M14,6 A3.5,3.5 0 1,1 13.99,6 Z"/>
+
+    <!-- 갈대/풀 왼쪽 -->
+    <path android:fillColor="#6A9040"
+        android:pathData="M4,40 L6,28 M8,42 L9,30 M2,38 L4,27"/>
+    <path android:fillColor="#8AB060"
+        android:pathData="M6,28 A3,4 0 1,1 5.99,28 Z"/>
+    <path android:fillColor="#8AB060"
+        android:pathData="M9,30 A3,4 0 1,1 8.99,30 Z"/>
+
+    <!-- 갈대/풀 오른쪽 -->
+    <path android:fillColor="#6A9040"
+        android:pathData="M58,40 L56,28 M54,42 L53,30 M60,38 L58,27"/>
+    <path android:fillColor="#8AB060"
+        android:pathData="M56,28 A3,4 0 1,1 55.99,28 Z"/>
+    <path android:fillColor="#8AB060"
+        android:pathData="M53,30 A3,4 0 1,1 52.99,30 Z"/>
+
+    <!-- 물 반짝임 -->
+    <path android:fillColor="#FFFFFF"
+        android:alpha="0.6"
+        android:pathData="M28,35 L29,34 L30,35 L29,36 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:alpha="0.6"
+        android:pathData="M36,41 L37,40 L38,41 L37,42 Z"/>
+</vector>

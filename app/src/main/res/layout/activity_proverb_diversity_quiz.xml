@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAF8F4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="14dp"
+        android:background="#F5F0E6"
+        android:elevation="2dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_back_btn"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="뒤로가기" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="언어 능력"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2A2520" />
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 / 10"
+            android:textSize="15sp"
+            android:textColor="#8A5E00"
+            android:textStyle="bold"
+            android:background="@drawable/bg_badge_progress_amber"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/btnTts"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="4dp"
+            android:text="🔊"
+            android:textSize="22sp"
+            android:gravity="center"
+            android:background="@drawable/bg_font_btn"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/btnFontSize"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginStart="4dp"
+            android:src="@drawable/ic_zoom_plus"
+            android:scaleType="centerInside"
+            android:padding="11dp"
+            android:background="@drawable/bg_font_btn"
+            android:contentDescription="글자 크기"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:max="10"
+        android:progress="1"
+        android:progressTint="#E8A020"
+        android:progressBackgroundTint="#EAE6DF" />
+
+    <!-- 콘텐츠 영역: 문제+드롭존(1/3) + 단어타일(2/3) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- 문제 영역 (1/3) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvFormatTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="끌어다 놓기"
+                android:textSize="14sp"
+                android:textColor="#8A5E00"
+                android:textStyle="bold"
+                android:background="@drawable/bg_badge_amber_light"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/tvQuestionDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="알맞은 말을 골라 아래 칸에 올려놓으세요"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1A1814"
+                android:lineSpacingMultiplier="1.4"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 문제 카드 + 드롭존 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_question_card"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvQuestionText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="문제가 여기에 표시됩니다."
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#2A2520"
+                    android:fontFamily="serif"
+                    android:lineSpacingMultiplier="1.4"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- 정답 드롭존 -->
+                <FrameLayout
+                    android:id="@+id/dropZone1"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/bg_drop_zone">
+
+                    <TextView
+                        android:id="@+id/tvDropHint1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="여기에 놓으세요"
+                        android:textSize="16sp"
+                        android:textColor="#C0B8AE" />
+                </FrameLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- 단어 타일 영역 (2/3) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="아래 단어를 골라 올려놓으세요"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#5A5248"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 단어 타일 2×2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:id="@+id/tile1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:gravity="center"
+                    android:text="보기 1"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#2A2520"
+                    android:background="@drawable/bg_word_tile" />
+
+                <TextView
+                    android:id="@+id/tile2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="보기 2"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#2A2520"
+                    android:background="@drawable/bg_word_tile" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tile3"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:gravity="center"
+                    android:text="보기 3"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#2A2520"
+                    android:background="@drawable/bg_word_tile" />
+
+                <TextView
+                    android:id="@+id/tile4"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="보기 4"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#2A2520"
+                    android:background="@drawable/bg_word_tile" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 하단 버튼 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="24dp"
+        android:background="#FAF8F4">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="다시하기"
+            android:textSize="18sp"
+            android:textColor="#5A5248"
+            android:textStyle="bold"
+            android:backgroundTint="#F0EDE6"
+            app:cornerRadius="14dp" />
+
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1.4"
+            android:text="정답 확인"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#E8A020"
+            app:cornerRadius="14dp" />
+    </LinearLayout>
+
+</LinearLayout>

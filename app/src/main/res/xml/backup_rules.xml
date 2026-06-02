@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 사용자별 경험치·칭호는 계정에 묶이므로 자동 백업 제외 -->
+    <exclude domain="sharedpref" path="exp_prefs" />
+    <exclude domain="sharedpref" path="title_prefs" />
+    <exclude domain="sharedpref" path="auth_prefs" />
+</full-backup-content>

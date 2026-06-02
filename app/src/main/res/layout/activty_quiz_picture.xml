@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF4F8">
+
+    <!-- 헤더 -->
+    <LinearLayout
+        android:id="@+id/layoutHeader"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="14dp"
+        android:background="#FFE8F0"
+        android:elevation="2dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_back_btn"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="뒤로가기" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="그림 맞추기"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#2A2520" />
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7 / 10"
+            android:textSize="12sp"
+            android:textColor="#8A2040"
+            android:textStyle="bold"
+            android:background="@drawable/bg_badge_progress_pink"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/btnTts"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="4dp"
+            android:text="🔊"
+            android:textSize="22sp"
+            android:gravity="center"
+            android:background="@drawable/bg_font_btn"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <ImageView
+            android:id="@+id/btnFontSize"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginStart="4dp"
+            android:src="@drawable/ic_zoom_plus"
+            android:scaleType="centerInside"
+            android:padding="11dp"
+            android:background="@drawable/bg_font_btn"
+            android:contentDescription="글자 크기"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <!-- 진행 바 -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:max="100"
+        android:progress="70"
+        android:progressTint="#D04070"
+        android:progressBackgroundTint="#F0C0D0" />
+
+    <!-- 콘텐츠 영역: 문제(1/3) + 그림 선택지(2/3) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- 문제 영역 (1/3) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvFormatTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="그림 고르기"
+                android:textSize="12sp"
+                android:textColor="#8A2040"
+                android:textStyle="bold"
+                android:background="@drawable/bg_badge_pink_light"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/tvQuestionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text='"오리무중"을 나타내는\n그림을 골라보세요'
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1A1814"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvHint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="힌트: 안개 속처럼 갈피를 못 잡는 상황이에요"
+                android:textSize="13sp"
+                android:textColor="#B0A898" />
+
+        </LinearLayout>
+
+        <!-- 그림 보기 2×2 (2/3) — GridLayout 대신 LinearLayout으로 이미지 짤림 방지 -->
+        <LinearLayout
+            android:id="@+id/gridImageChoices"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:orientation="vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp">
+
+            <!-- 1행 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:layout_marginBottom="6dp">
+
+                <!-- 보기 1 -->
+                <LinearLayout
+                    android:id="@+id/imgChoice1"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_img_choice"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/ivChoice1"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_img_choice_sun"
+                        android:scaleType="centerInside"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="보기1 그림" />
+
+                    <TextView
+                        android:id="@+id/tvImgLabel1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="해가 뜨는\n맑은 아침"
+                        android:textSize="13sp"
+                        android:textColor="#555555"
+                        android:gravity="center"
+                        android:layout_marginTop="6dp"
+                        android:lineSpacingMultiplier="1.3" />
+                </LinearLayout>
+
+                <!-- 보기 2 -->
+                <LinearLayout
+                    android:id="@+id/imgChoice2"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_img_choice"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/ivChoice2"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_img_choice_fog"
+                        android:scaleType="centerInside"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="보기2 그림" />
+
+                    <TextView
+                        android:id="@+id/tvImgLabel2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="짙은 안개 속\n길 잃은 모습"
+                        android:textSize="13sp"
+                        android:textColor="#555555"
+                        android:gravity="center"
+                        android:layout_marginTop="6dp"
+                        android:lineSpacingMultiplier="1.3" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- 2행 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <!-- 보기 3 -->
+                <LinearLayout
+                    android:id="@+id/imgChoice3"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_img_choice"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/ivChoice3"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_img_choice_mountain"
+                        android:scaleType="centerInside"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="보기3 그림" />
+
+                    <TextView
+                        android:id="@+id/tvImgLabel3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="산을 오르는\n모습"
+                        android:textSize="13sp"
+                        android:textColor="#555555"
+                        android:gravity="center"
+                        android:layout_marginTop="6dp"
+                        android:lineSpacingMultiplier="1.3" />
+                </LinearLayout>
+
+                <!-- 보기 4 -->
+                <LinearLayout
+                    android:id="@+id/imgChoice4"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_img_choice"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:id="@+id/ivChoice4"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_img_choice_river"
+                        android:scaleType="centerInside"
+                        android:adjustViewBounds="true"
+                        android:contentDescription="보기4 그림" />
+
+                    <TextView
+                        android:id="@+id/tvImgLabel4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="강물이\n흘러가는 모습"
+                        android:textSize="13sp"
+                        android:textColor="#555555"
+                        android:gravity="center"
+                        android:layout_marginTop="6dp"
+                        android:lineSpacingMultiplier="1.3" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 하단 버튼 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="22dp"
+        android:background="#FFF4F8">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="비우기"
+            android:textSize="16sp"
+            android:textColor="#5A5248"
+            android:textStyle="bold"
+            android:backgroundTint="#F8E0E8"
+            app:cornerRadius="14dp" />
+
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1.4"
+            android:text="정답확인"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#D04070"
+            app:cornerRadius="14dp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/ic_tree_stage3">
+
+    <!-- 기둥이 땅에서 웅장하게 솟아오름 -->
+    <target android:name="trunk_group">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="750"
+                android:propertyName="scaleY"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/decelerate_cubic"/>
+        </aapt:attr>
+    </target>
+
+    <!-- 잎 캐노피 팡 터지듯 등장 (오버슈트로 생동감) -->
+    <target android:name="canopy_group">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:startOffset="500"
+                    android:duration="700"
+                    android:propertyName="scaleX"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/overshoot"/>
+                <objectAnimator
+                    android:startOffset="500"
+                    android:duration="700"
+                    android:propertyName="scaleY"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/overshoot"/>
+            </set>
+        </aapt:attr>
+    </target>
+
+    <!-- 꽃·열매 등장 (페이드인) -->
+    <target android:name="details_group">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:startOffset="1000"
+                android:duration="600"
+                android:propertyName="alpha"
+                android:valueFrom="0"
+                android:valueTo="1"
+                android:valueType="floatType"/>
+        </aapt:attr>
+    </target>
+
+    <!-- 빛 입자 반짝이며 등장 후 유지 (루프) -->
+    <target android:name="sparkle_group">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:startOffset="1400"
+                    android:duration="500"
+                    android:propertyName="alpha"
+                    android:valueFrom="0"
+                    android:valueTo="0.9"
+                    android:valueType="floatType"/>
+                <objectAnimator
+                    android:startOffset="1400"
+                    android:duration="500"
+                    android:propertyName="translateY"
+                    android:valueFrom="0"
+                    android:valueTo="-18"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/decelerate_quad"/>
+                <objectAnimator
+                    android:startOffset="1900"
+                    android:duration="600"
+                    android:propertyName="alpha"
+                    android:valueFrom="0.9"
+                    android:valueTo="0"
+                    android:valueType="floatType"/>
+            </set>
+        </aapt:attr>
+    </target>
+
+</animated-vector>

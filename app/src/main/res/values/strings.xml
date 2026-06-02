@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CapStone_Design</string>
+
+    <!-- 카카오 로그인: 카카오 개발자 콘솔에서 네이티브 앱 키로 교체 -->
+    <string name="kakao_app_key">YOUR_KAKAO_NATIVE_APP_KEY</string>
+    <!-- kakao + 네이티브 앱 키 형식 (예: kakao1234567890abcdef) -->
+    <string name="kakao_scheme">kakaoYOUR_KAKAO_NATIVE_APP_KEY</string>
+</resources>

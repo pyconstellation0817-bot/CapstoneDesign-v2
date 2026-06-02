@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAF8F4">
+
+    <!-- 헤더 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="32dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="‹"
+            android:textSize="28sp"
+            android:textColor="#4A7C59"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="아이디 · 비밀번호 찾기"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2A2520"
+            android:gravity="center" />
+
+        <View android:layout_width="44dp" android:layout_height="44dp" />
+    </LinearLayout>
+
+    <!-- 탭 버튼 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="28dp"
+        android:paddingEnd="28dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="0dp">
+
+        <TextView
+            android:id="@+id/tabFindId"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="아이디 찾기"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#4A7C59"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/tabFindPw"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="비밀번호 찾기"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#9A9088"
+            android:gravity="center"
+            android:background="#FAF8F4"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#DDD8D0"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp" />
+
+    <!-- 아이디 찾기 섹션 -->
+    <LinearLayout
+        android:id="@+id/sectionFindId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingEnd="28dp"
+        android:paddingTop="28dp"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="가입 시 입력한 이름과 생년월일로\n아이디를 찾을 수 있어요."
+            android:textSize="15sp"
+            android:textColor="#9A9088"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="이름"
+            android:textSize="16sp"
+            android:textColor="#5A5450"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etFindIdName"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_input_field"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="성함을 입력해 주세요"
+            android:textColorHint="#C0B8B0"
+            android:textSize="17sp"
+            android:textColor="#2A2520"
+            android:inputType="textPersonName"
+            android:maxLines="1"
+            android:layout_marginBottom="16dp"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="생년월일"
+            android:textSize="16sp"
+            android:textColor="#5A5450"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etFindIdBirth"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_input_field"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="예) 19500101"
+            android:textColorHint="#C0B8B0"
+            android:textSize="17sp"
+            android:textColor="#2A2520"
+            android:inputType="number"
+            android:maxLines="1"
+            android:maxLength="8"
+            android:layout_marginBottom="28dp"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:id="@+id/btnConfirmFindId"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="아이디 찾기"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="@drawable/bg_btn_primary"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- 결과 표시 -->
+        <LinearLayout
+            android:id="@+id/layoutFindIdResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="20dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="찾은 아이디"
+                android:textSize="14sp"
+                android:textColor="#9A9088"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvFoundId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2A2520" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 비밀번호 찾기 섹션 -->
+    <LinearLayout
+        android:id="@+id/sectionFindPw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="28dp"
+        android:paddingEnd="28dp"
+        android:paddingTop="28dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="가입한 이메일로 임시 비밀번호를\n전송해 드릴게요."
+            android:textSize="15sp"
+            android:textColor="#9A9088"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="가입한 이메일"
+            android:textSize="16sp"
+            android:textColor="#5A5450"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etFindPwEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_input_field"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="이메일 주소를 입력해 주세요"
+            android:textColorHint="#C0B8B0"
+            android:textSize="17sp"
+            android:textColor="#2A2520"
+            android:inputType="textEmailAddress"
+            android:maxLines="1"
+            android:layout_marginBottom="28dp"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:id="@+id/btnConfirmFindPw"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="임시 비밀번호 전송"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="@drawable/bg_btn_primary"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+</LinearLayout>
